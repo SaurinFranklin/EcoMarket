@@ -1,0 +1,8 @@
+[
+  {"nombre": "Manzanas Orgánicas", "precio": 3500, "unidad": "kg", "descripcion": "Dulces y crujientes", "imagen": "img/manzanas.jpg"},
+  {"nombre": "Zanahorias Orgánicas", "precio": 2800, "unidad": "kg", "descripcion": "Frescas y llenas de vitaminas", "imagen": "img/zanahorias.jpg"},
+  {"nombre": "Espinacas Baby", "precio": 2500, "unidad": "bolsa", "descripcion": "Hojas tiernas y saludables", "imagen": "img/espinacas.jpg"},
+  {"nombre": "Tomates Cherry", "precio": 4500, "unidad": "kg", "descripcion": "Dulces como caramelo", "imagen": "img/tomates.jpg"},
+  {"nombre": "Lechuga Hidropónica", "precio": 2000, "unidad": "unidad", "descripcion": "Siempre fresca", "imagen": "img/lechuga.jpg"},
+  {"nombre": "Brócoli Orgánico", "precio": 3800, "unidad": "kg", "descripcion": "Alto en nutrientes", "imagen": "img/brocoli.jpg"}
+]

@@ -1,0 +1,35 @@
+/* Fuentes y colores principales */
+body {
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Playfair Display', serif;
+  color: #2d6a4f;
+}
+
+.text-success { color: #40916c !important; }
+.bg-success { background-color: #40916c !important; }
+.btn-success { background-color: #40916c; border-color: #40916c; }
+.btn-success:hover { background-color: #2d6a4f; }
+
+/* Hero */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../img/hero.jpg') center/cover no-repeat;
+  min-height: 90vh;
+}
+
+/* Cards productos */
+.card {
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* Navbar transparente al hacer scroll */
+.navbar.scrolled {
+  background-color: rgba(255,255,255,0.95) !important;
+}
